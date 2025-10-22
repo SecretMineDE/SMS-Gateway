@@ -1,0 +1,4 @@
+requests
+pyyaml
+paho-mqtt
+tplinkrouterc6u

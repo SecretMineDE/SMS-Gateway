@@ -1,0 +1,12 @@
+mqtt:
+  host: mqtt.local
+  port: 1883
+  user: mqtt
+  password: mqtt
+  client_id: sms-gateway
+mr100:
+  host: 192.168.0.1
+  password: mySecurePassword
+sms:
+  receiver_map:
+    notification/sms_me: "+49123456789"
