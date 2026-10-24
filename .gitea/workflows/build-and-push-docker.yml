@@ -1,5 +1,4 @@
 name: Build and Push Image to docker hub
-run-name: ${{ gitea.actor }} is building, testing and deploying the static page
 on: [push]
 
 jobs:
