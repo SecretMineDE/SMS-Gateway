@@ -1,5 +1,4 @@
 name: Build and Push Image
-run-name: ${{ gitea.actor }} is building, testing and deploying the static page
 on: [push]
 
 jobs:
@@ -23,5 +22,5 @@ jobs:
           file: Dockerfile
           context: .
           push: true
-          tags: git.secretmine.de/secretminede/sms-gateway:latest
+          tags: git.secretmine.de/internal-images/sms-gateway:latest
     
